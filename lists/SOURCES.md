@@ -7,20 +7,20 @@ parse them, so the credits live here instead.
 
 | List | Detected | Group | IPv4 | IPv6 | Domains | Status | Source |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- |
-| spamhaus-drop | IPs, JSON | core (auto) | 1622 | 84 | 0 | ok | https://www.spamhaus.org/drop/drop_v4.json<br>https://www.spamhaus.org/drop/drop_v6.json<br>(c) 2026 The Spamhaus Project SLU, data of 2026-12-10 15:26 UTC; (c) 2026 The Spamhaus Project SLU, data of 2026-12-12 02:56 UTC |
+| spamhaus-drop | IPs, JSON | core (auto) | 1622 | 84 | 0 | ok | https://www.spamhaus.org/drop/drop_v4.json<br>https://www.spamhaus.org/drop/drop_v6.json<br>(c) 2026 The Spamhaus Project SLU, data of 2026-12-10 15:26 UTC; (c) 2026 The Spamhaus Project SLU, data of 2026-12-09 14:56 UTC |
 | firehol-level1 | IPs, plain list | core (auto) | 4606 | 0 | 0 | ok | https://iplists.firehol.org/files/firehol_level1.netset |
 | et-block-ips | IPs, plain list | core (auto) | 1643 | 0 | 0 | ok | https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt |
 | dshield | IPs, start-end ranges | core (auto) | 20 | 0 | 0 | ok | https://feeds.dshield.org/block.txt |
 | feodo-tracker | IPs, plain list | core | 5 | 0 | 0 | ok | https://feodotracker.abuse.ch/downloads/ipblocklist.txt |
-| ipsum-level3 | IPs, plain list | inbound (auto) | 12747 | 0 | 0 | ok | https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt |
-| blocklist-de | IPs, plain list | inbound (auto) | 17010 | 424 | 0 | ok | https://lists.blocklist.de/lists/all.txt |
-| cins-army | IPs, plain list | inbound (auto) | 13248 | 0 | 0 | ok | https://cinsscore.com/list/ci-badguys.txt |
+| ipsum-level3 | IPs, plain list | inbound (auto) | 12529 | 0 | 0 | ok | https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt |
+| blocklist-de | IPs, plain list | inbound (auto) | 16458 | 382 | 0 | ok | https://lists.blocklist.de/lists/all.txt |
+| cins-army | IPs, plain list | inbound (auto) | 13221 | 0 | 0 | ok | https://cinsscore.com/list/ci-badguys.txt |
 | et-compromised | IPs, plain list | inbound (auto) | 1791 | 0 | 0 | ok | https://rules.emergingthreats.net/blockrules/compromised-ips.txt |
-| binarydefense | IPs, plain list | inbound (auto) | 968 | 0 | 0 | ok | https://www.binarydefense.com/banlist.txt |
-| greensnow | IPs, plain list | inbound (auto) | 2290 | 0 | 0 | ok | https://blocklist.greensnow.co/greensnow.txt |
-| combined-all | merged | all | 36781 | 508 | 0 | ok | merged from the feeds in this group |
-| combined-core | merged | core | 4610 | 84 | 0 | ok | merged from the feeds in this group |
-| combined-inbound | merged | inbound | 33437 | 424 | 0 | ok | merged from the feeds in this group |
+| binarydefense | IPs, plain list | inbound (auto) | 1334 | 0 | 0 | ok | https://www.binarydefense.com/banlist.txt |
+| greensnow | IPs, plain list | inbound (auto) | 2296 | 0 | 0 | ok | https://blocklist.greensnow.co/greensnow.txt |
+| combined-all | merged | all | 35706 | 466 | 0 | ok | merged from the feeds in this group |
+| combined-core | merged | core | 4622 | 84 | 0 | ok | merged from the feeds in this group |
+| combined-inbound | merged | inbound | 32721 | 382 | 0 | ok | merged from the feeds in this group |
 
 Spamhaus DROP data is provided by The Spamhaus Project. Terms:
 https://www.spamhaus.org/drop/terms/
